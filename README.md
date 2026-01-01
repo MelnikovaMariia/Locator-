@@ -1,2 +1,2 @@
-# Locator-
-Create a locator in maya 
+# Locator
+This script creates a locator in maya, and thats it =)))
